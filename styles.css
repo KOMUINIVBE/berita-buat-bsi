@@ -423,10 +423,9 @@ button { color: inherit; }
 .share-button:hover { background: var(--red); }
 
 .scroll-reveal {
-  opacity: 0;
-  transform: translateY(24px) scale(.99);
   transition: opacity .65s ease, transform .72s cubic-bezier(.2,.7,.2,1);
 }
+.scroll-reveal.is-pending { opacity: 0; transform: translateY(24px) scale(.99); }
 .scroll-reveal.is-visible { opacity: 1; transform: translateY(0) scale(1); }
 .highlight-stack.scroll-reveal { transition-delay: 100ms; }
 .highlight-feature.scroll-reveal.is-visible:hover { transform: translateY(-5px); }

@@ -380,6 +380,7 @@ const revealObserver = "IntersectionObserver" in window
   ? new IntersectionObserver((entries, observer) => {
       entries.forEach((entry) => {
         if (!entry.isIntersecting) return;
+        entry.target.classList.remove("is-pending");
         entry.target.classList.add("is-visible");
         observer.unobserve(entry.target);
       });
@@ -387,7 +388,10 @@ const revealObserver = "IntersectionObserver" in window
   : null;
 
 document.querySelectorAll(".scroll-reveal").forEach((element) => {
-  if (revealObserver) revealObserver.observe(element);
+  if (revealObserver) {
+    element.classList.add("is-pending");
+    revealObserver.observe(element);
+  }
   else element.classList.add("is-visible");
 });
 
