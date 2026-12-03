@@ -386,6 +386,11 @@ const revealObserver = "IntersectionObserver" in window
     }, { threshold: 0.12, rootMargin: "0px 0px -36px 0px" })
   : null;
 
+document.querySelectorAll(".scroll-reveal").forEach((element) => {
+  if (revealObserver) revealObserver.observe(element);
+  else element.classList.add("is-visible");
+});
+
 document.querySelector("#today").textContent = new Intl.DateTimeFormat("id-ID", {
   weekday: "long",
   day: "numeric",
