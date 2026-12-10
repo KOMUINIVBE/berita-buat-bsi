@@ -10,37 +10,28 @@ function sourceSearchUrl(outlet, query) {
 
 const curatedDate = "Dikurasi 30 Sep 2026";
 const pressReleaseArticle = {
-  id: "pkm-pamulang-tengah-2026",
+  id: "pkm-anti-bullying-sdn-legok-i-2026",
   category: "Kampus",
-  title: "Mahasiswa Ilmu Komunikasi UBSI Edukasi Siswa SDN Pamulang Tengah untuk Cerdas dan Aman Bermedia Sosial Sejak Dini",
-  summary: "Edukasi literasi digital untuk 31 siswa kelas 5C membahas privasi, hoaks, dan etika bermedia sosial. Pemahaman siswa meningkat dari 40% menjadi 85%.",
-  author: "Tim PKM Ilmu Komunikasi UBSI",
-  date: "2026-11-13",
-  readTime: "3 menit baca",
-  image: "images/pkm-sdn-pamulang-tengah.jpeg",
-  alt: "Mahasiswa UBSI berfoto bersama siswa SDN Pamulang Tengah setelah kegiatan edukasi literasi digital",
+  title: "Bangun Karakter Ramah Anak, Mahasiswa UBSI Kampus BSD Gelar Edukasi Stop Bullying di SDN Legok I",
+  summary: "Sebanyak 36 siswa kelas 4 mengikuti edukasi anti-perundungan untuk membangun lingkungan sekolah yang positif, aman, dan ramah anak.",
+  author: "Tim PKM UBSI Kampus BSD",
+  date: "2026-11-23",
+  readTime: "4 menit baca",
+  image: "images/dsc03682.JPG",
+  alt: "Mahasiswa UBSI Kampus BSD bersama siswa SDN Legok I usai kegiatan edukasi stop bullying",
   body: `UNTUK DISIARKAN SEGERA
 
-TANGERANG SELATAN, 13 November 2026 – Menanggapi tingginya interaksi anak-anak dengan dunia digital, sekelompok mahasiswa Program Studi Ilmu Komunikasi Universitas Bina Sarana Informatika (UBSI) sukses menyelenggarakan kegiatan Pengabdian Kepada Masyarakat (PKM) bertajuk “Membangun Generasi Muda yang Bijak, Aman, dan Bertanggung Jawab dalam Bermedia Sosial”. Kegiatan ini berlangsung interaktif di SDN Pamulang Tengah, Tangerang Selatan, pada Jumat (6/11).
+TANGERANG — Sebagai wujud nyata pelaksanaan Tri Dharma Perguruan Tinggi, mahasiswa Universitas Bina Sarana Informatika (UBSI) Kampus BSD menyelenggarakan kegiatan Pengabdian kepada Masyarakat (PKM) di SDN Legok I pada Senin, 23 November 2026, pukul 10.00 hingga 11.00 WIB.
 
-Program edukasi ini diinisiasi oleh kelompok mahasiswa yang dipimpin oleh Balqis Isra’ Fitriyah Sinaga selaku Ketua Pelaksana, bersama Luthfiah Diah Rahmawati, Agisya Anindita Devara, Muhammad Dimasyanto Putra, Uswatun Nisa K.S.R.K, dan Razan Muhammad Ihsan Rahmadi. Kegiatan edukasi digital ini dibimbing langsung oleh Dosen Mata Kuliah Character Building UBSI, Ibu Cindyra Galuhwardani, M.Pd.
+Dengan tema “Membangun Lingkungan Sekolah Positif Anti Bullying”, kegiatan ini diikuti oleh 36 siswa kelas 4 dengan tujuan membangun karakter ramah anak sekaligus menanamkan pemahaman sejak dini mengenai pentingnya empati dan sikap saling menghormati di lingkungan sekolah.
 
-Berfokus pada 31 siswa kelas 5C, kegiatan ini dirancang secara khusus untuk menanamkan pondasi literasi digital sejak usia dini. Materi yang disampaikan meliputi pentingnya menjaga privasi dan keamanan data pribadi, panduan mengenali serta menyaring berita bohong (hoaks), dan pemahaman etika guna mencegah perundungan siber (cyberbullying). Edukasi dikemas secara ringan dan menyenangkan melalui metode presentasi interaktif, sesi ice breaking, dan kuis berhadiah yang berhasil memicu antusiasme para siswa.
+Rangkaian acara diawali dengan penyampaian materi edukatif seputar stop bullying. Dalam sesi ini, mahasiswa UBSI Kampus BSD memaparkan secara sederhana mengenai pengertian perundungan, bentuk-bentuk perilaku bullying—baik secara verbal, fisik, maupun sosial—serta dampak buruk yang ditimbulkan bagi korban. Pendekatan komunikasi yang ramah anak membuat para siswa mudah memahami batasan perilaku yang baik dan tidak baik dalam pergaulan sehari-hari.
 
-Berdasarkan hasil pengamatan dan evaluasi tim, program ini membawa dampak positif yang terukur. Tingkat partisipasi dan pemahaman literasi digital siswa melonjak signifikan, dari yang sebelumnya hanya berada di angka 40%, meningkat tajam menjadi 85% setelah sesi edukasi selesai dilaksanakan.
+Agar penyampaian pesan lebih menarik, kegiatan dilanjutkan dengan sesi menonton bersama video animasi bertema stop bullying. Melalui tayangan visual tersebut, para siswa diajak melihat gambaran situasi nyata di lingkungan pertemanan serta langkah bijak yang harus dilakukan apabila melihat atau mengalami tindakan perundungan.
 
-“Melalui kegiatan ini, kami berharap generasi muda, khususnya adik-adik di SDN Pamulang Tengah, tidak hanya sekadar menjadi penikmat teknologi, tetapi tumbuh menjadi pengguna yang cerdas, kritis, dan beretika,” ujar Balqis Isra’ Fitriyah Sinaga, Ketua Pelaksana kegiatan. “Kebiasaan positif dalam bermedia sosial harus ditanamkan sejak dini agar tercipta lingkungan digital yang sehat, aman, dan meminimalisir risiko negatif seperti penipuan maupun kejahatan siber lainnya.”
+Suasana kelas semakin hidup saat memasuki sesi tanya jawab interaktif. Sebanyak 36 siswa kelas 4 tampak antusias mengangkat tangan untuk menjawab pertanyaan seputar materi yang telah disampaikan sekaligus berbagi pendapat mengenai pentingnya menjaga pertemanan yang positif. Sebagai bentuk apresiasi atas keberanian dan keaktifan peserta, mahasiswa UBSI Kampus BSD menutup kegiatan dengan sesi pembagian hadiah dan foto bersama penuh keceriaan.
 
-Pihak SDN Pamulang Tengah, yang diwakili oleh Wali Kelas 5C, Bapak Adi Wijaya, S.Pd., menyambut baik inisiatif ini dan memberikan dukungan secara penuh. Kolaborasi sinergis antara institusi pendidikan tinggi dan sekolah dasar ini diharapkan dapat menjadi langkah awal yang berkelanjutan dalam membentuk karakter bangsa yang berlandaskan nilai-nilai luhur di era digital yang serba cepat ini.
-
-Tentang Tim PKM Ilmu Komunikasi UBSI
-Tim PKM ini merupakan kelompok mahasiswa semester berjalan dari Program Studi Ilmu Komunikasi, Fakultas Komunikasi & Bahasa, Universitas Bina Sarana Informatika. Program Pengabdian Kepada Masyarakat ini adalah bentuk nyata implementasi mata kuliah Character Building, yang bertujuan melatih mahasiswa untuk terjun langsung memecahkan permasalahan di masyarakat dan mengabdi melalui edukasi yang bermanfaat.
-
-Kontak Media:
-Razan Muhammad Ihsan Rahmadi
-Divisi Publikasi & Dokumentasi
-Tim PKM Ilmu Komunikasi UBSI
-NIM: 44251473`,
+Melalui kegiatan PKM ini, mahasiswa UBSI Kampus BSD berharap edukasi anti-perundungan dapat terus diterapkan dalam keseharian siswa di sekolah maupun di rumah, sehingga tercipta lingkungan belajar yang aman, nyaman, dan bebas dari tindakan perundungan.`,
   sources: []
 };
 const fallbackArticles = [
