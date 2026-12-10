@@ -125,7 +125,7 @@ def category_for(title, summary, default_category=None):
 def fetch_feed(feed):
     request = Request(
         feed["url"],
-        headers={"User-Agent": "UBSI-Kini-NewsReader/1.0", "Accept": "application/rss+xml, application/xml, text/xml"},
+        headers={"User-Agent": "COMNEWS-ID-NewsReader/1.0", "Accept": "application/rss+xml, application/xml, text/xml"},
     )
     with urlopen(request, timeout=12) as response:
         root = ET.fromstring(response.read())
@@ -177,7 +177,7 @@ def fetch_feed(feed):
 def fetch_kompas():
     request = Request(
         "https://www.kompas.com/",
-        headers={"User-Agent": "Mozilla/5.0 (compatible; UBSI-Kini-NewsReader/1.0)", "Accept": "text/html"},
+        headers={"User-Agent": "Mozilla/5.0 (compatible; COMNEWS-ID-NewsReader/1.0)", "Accept": "text/html"},
     )
     with urlopen(request, timeout=12) as response:
         parser = KompasArticleParser()
@@ -280,5 +280,5 @@ class NewsHandler(SimpleHTTPRequestHandler):
 
 if __name__ == "__main__":
     server = ThreadingHTTPServer(("127.0.0.1", PORT), NewsHandler)
-    print(f"UBSI Kini berjalan di http://127.0.0.1:{PORT}")
+    print(f"COMNEWS.ID berjalan di http://127.0.0.1:{PORT}")
     server.serve_forever()
